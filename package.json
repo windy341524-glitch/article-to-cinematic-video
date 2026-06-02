@@ -1,0 +1,24 @@
+{
+  "name": "article-to-cinematic-video",
+  "version": "0.1.0",
+  "description": "Transform articles into cinematic short-video production materials: storyboard, image prompts, video prompts, Voicebox MCP voice segments, edit timeline, and director board.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "a2cv": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "demo": "tsx src/pipeline/runDemo.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "tsx": "^4.0.0",
+    "typescript": "^5.5.0"
+  }
+}
